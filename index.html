@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local-First Finance Automation Tools — CSV Reconcile, PDF Invoice Parser & SaaS Spend Auditor</title>
+<meta name="description" content="Three zero-dependency, offline-first Python CLIs for finance operations: reconcile payment CSVs, extract PDF invoices, and audit hidden SaaS spend. Free MIT source on GitHub; optional one-time Pro kits from $9.">
+<link rel="canonical" href="https://lcwhgzsyzc-boop.github.io/">
+<meta name="theme-color" content="#0f766e">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Local-First Finance Tools">
+<meta property="og:title" content="Local-First Finance Automation Tools">
+<meta property="og:description" content="Reconcile payment CSVs, extract PDF invoices, and find hidden SaaS spend — all locally, with zero-dependency Python CLIs. Free MIT source; optional Pro kits from $9.">
+<meta property="og:url" content="https://lcwhgzsyzc-boop.github.io/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Local-First Finance Automation Tools">
+<meta name="twitter:description" content="Three offline-first Python CLIs for finance ops. Free MIT source; optional one-time Pro kits from $9.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Cpath d='M18 40l10-10 7 7 12-14' fill='none' stroke='white' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Local-First Finance Automation Tools",
+  "url": "https://lcwhgzsyzc-boop.github.io/",
+  "itemListElement": [
+    {"@type": "SoftwareApplication", "name": "CSV Reconcile CLI", "applicationCategory": "FinanceApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://github.com/lcwhgzsyzc-boop/csv-reconcile-cli"},
+    {"@type": "SoftwareApplication", "name": "PDF Invoice Parser CLI", "applicationCategory": "FinanceApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://github.com/lcwhgzsyzc-boop/pdf-invoice-parser-cli"},
+    {"@type": "SoftwareApplication", "name": "SaaS Spend Auditor CLI", "applicationCategory": "FinanceApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://github.com/lcwhgzsyzc-boop/saas-spend-auditor-cli"}
+  ]
+}
+</script>
+<style>
+  :root{
+    --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --bg:#f8fafc;
+    --card:#ffffff; --accent:#0f766e; --accent-ink:#0b5f59; --soft:#ecfdf5;
+    --warm:#b45309; --warm-soft:#fffbeb; --radius:14px;
+    --shadow:0 1px 2px rgba(15,23,42,.05),0 12px 32px -20px rgba(15,23,42,.35);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{--ink:#e2e8f0;--muted:#94a3b8;--line:#1e293b;--bg:#0b1220;--card:#111a2e;--soft:#0c2b25;--warm-soft:#2a2007;--shadow:0 1px 2px rgba(0,0,0,.4),0 12px 32px -20px rgba(0,0,0,.8);}
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  header.site{border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--card) 88%,transparent);position:sticky;top:0;z-index:10;backdrop-filter:blur(8px)}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+  .logo{width:28px;height:28px;border-radius:8px;background:var(--accent);display:grid;place-items:center;color:#fff;font-size:15px;font-weight:800}
+  nav.links{display:flex;gap:18px;font-size:14px;font-weight:600}
+  nav.links a{color:var(--muted)}
+  nav.links a:hover{color:var(--accent);text-decoration:none}
+  .hero{padding:64px 0 40px;max-width:760px}
+  .eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);background:var(--soft);border:1px solid color-mix(in srgb,var(--accent) 22%,transparent);padding:5px 10px;border-radius:999px;margin-bottom:18px}
+  h1{font-size:clamp(30px,5vw,48px);line-height:1.1;letter-spacing:-.03em;margin:0 0 16px}
+  .lede{font-size:clamp(17px,2.2vw,20px);color:var(--muted);margin:0 0 24px}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;padding:12px 18px;border-radius:10px;border:1px solid transparent;transition:transform .15s ease,box-shadow .15s ease}
+  .btn:hover{text-decoration:none;transform:translateY(-1px)}
+  .btn.primary{background:var(--accent);color:#fff;box-shadow:var(--shadow)}
+  .btn.primary:hover{background:var(--accent-ink)}
+  .btn.ghost{background:var(--card);color:var(--ink);border-color:var(--line)}
+  .trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin:28px 0 0;padding:0;list-style:none;font-size:14px;color:var(--muted)}
+  .trust li{display:flex;align-items:center;gap:7px}
+  .tick{color:var(--accent);font-weight:800}
+  section{padding:44px 0}
+  .section-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:22px}
+  h2{font-size:clamp(22px,3vw,30px);letter-spacing:-.02em;margin:0}
+  .sub{color:var(--muted);margin:6px 0 0;font-size:15px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+  .card h3{font-size:19px;margin:0 0 4px;letter-spacing:-.01em}
+  .tagline{color:var(--muted);font-size:14px;margin:0 0 16px;min-height:42px}
+  .compare{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+  .tier{border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;flex-direction:column;gap:6px}
+  .tier.free{background:var(--bg)}
+  .tier.pro{background:var(--soft);border-color:color-mix(in srgb,var(--accent) 28%,transparent)}
+  .tier .label{font-size:11px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+  .tier.pro .label{color:var(--accent)}
+  .tier .price{font-size:20px;font-weight:800;letter-spacing:-.02em}
+  .tier .price small{font-size:11px;font-weight:600;color:var(--muted);letter-spacing:0}
+  .tier ul{margin:0;padding-left:16px;font-size:12.5px;color:var(--muted);line-height:1.55}
+  .card .actions{margin-top:auto;display:flex;flex-direction:column;gap:8px}
+  .mini-btn{display:block;text-align:center;font-size:14px;font-weight:700;padding:10px 12px;border-radius:9px;border:1px solid var(--line);color:var(--ink);background:var(--card)}
+  .mini-btn:hover{text-decoration:none;border-color:var(--accent);color:var(--accent)}
+  .mini-btn.buy{background:var(--accent);border-color:var(--accent);color:#fff}
+  .mini-btn.buy:hover{background:var(--accent-ink);color:#fff}
+  .estimator{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px);box-shadow:var(--shadow)}
+  .est-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:26px;align-items:start}
+  .field{margin-bottom:16px}
+  .field label{display:block;font-size:13.5px;font-weight:700;margin-bottom:6px}
+  .field .hint{font-weight:400;color:var(--muted);font-size:12.5px}
+  .field input{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink);font-size:16px;font-family:inherit}
+  .field input:focus{outline:3px solid color-mix(in srgb,var(--accent) 28%,transparent);border-color:var(--accent)}
+  .results{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:18px;min-height:100%}
+  .result-main{font-size:clamp(28px,4vw,38px);font-weight:800;letter-spacing:-.03em;color:var(--accent);line-height:1.15}
+  .result-main small{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+  .result-rows{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:9px}
+  .result-rows li{display:flex;justify-content:space-between;gap:12px;font-size:14px;border-top:1px dashed var(--line);padding-top:9px}
+  .result-rows li:first-child{border-top:0;padding-top:0}
+  .result-rows .k{color:var(--muted)}
+  .result-rows .v{font-weight:700;font-variant-numeric:tabular-nums}
+  .assume{font-size:12px;color:var(--muted);margin:14px 0 0;line-height:1.5}
+  .notice{border-left:3px solid var(--warm);background:var(--warm-soft);padding:12px 14px;border-radius:0 10px 10px 0;font-size:13px;color:var(--muted);margin-top:16px}
+  footer{border-top:1px solid var(--line);padding:30px 0 40px;color:var(--muted);font-size:13.5px}
+  .foot{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+  @media (max-width:720px){
+    .est-grid{grid-template-columns:1fr}
+    .compare{grid-template-columns:1fr}
+    nav.links{display:none}
+    .hero{padding:44px 0 28px}
+  }
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="Local-First Finance Tools home"><span class="logo" aria-hidden="true">↗</span>Local-First Finance Tools</a>
+    <nav class="links" aria-label="Primary">
+      <a href="#tools">Tools</a>
+      <a href="#estimator">Leakage estimator</a>
+      <a href="https://github.com/lcwhgzsyzc-boop?tab=repositories" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <span class="eyebrow">Zero-dependency · Offline-first · MIT core</span>
+      <h1 id="hero-title">Finance workflows that never upload your books.</h1>
+      <p class="lede">Three small Python CLIs that reconcile payout CSVs, pull data out of PDF invoices, and expose hidden SaaS subscriptions — all on your own machine. Read the source, run the free edition, or buy a one-time Pro kit.</p>
+      <div class="hero-cta">
+        <a class="btn primary" href="#tools">Compare free vs Pro</a>
+        <a class="btn ghost" href="#estimator">Estimate your annual leakage</a>
+      </div>
+      <ul class="trust">
+        <li><span class="tick">✓</span> No account, no cloud, no telemetry</li>
+        <li><span class="tick">✓</span> Standard-library Python only</li>
+        <li><span class="tick">✓</span> One-time purchase, no subscription</li>
+      </ul>
+    </section>
+
+    <section id="tools" aria-labelledby="tools-title">
+      <div class="section-head">
+        <div>
+          <h2 id="tools-title">The tool matrix</h2>
+          <p class="sub">Every free tier is the complete working core, published under MIT. Pro kits add the edge cases, rules libraries, and commercial-use license.</p>
+        </div>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>CSV Reconcile CLI</h3>
+          <p class="tagline">Match Stripe, PayPal, Gumroad, or Shopify payout CSVs against your bank statement and flag every unmatched row.</p>
+          <div class="compare">
+            <div class="tier free">
+              <span class="label">Free · MIT</span>
+              <span class="price">$0</span>
+              <ul><li>Core reconcile engine</li><li>Markdown + CSV reports</li><li>Demo dataset</li></ul>
+            </div>
+            <div class="tier pro">
+              <span class="label">Pro Kit</span>
+              <span class="price">$9 <small>one-time</small></span>
+              <ul><li>Pro CLI + editable rates</li><li>Commercial-use license</li><li>Extended demo data</li></ul>
+            </div>
+          </div>
+          <div class="actions">
+            <a class="mini-btn" href="https://github.com/lcwhgzsyzc-boop/csv-reconcile-cli" rel="noopener">View free source on GitHub</a>
+            <a class="mini-btn buy" href="https://3275766967876.gumroad.com/l/hngxh" rel="noopener">Get Pro Kit — $9</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>PDF Invoice Parser CLI</h3>
+          <p class="tagline">Turn a folder of English PDF invoices into a clean CSV and JSON summary — invoice numbers, dates, vendors, tax, and totals.</p>
+          <div class="compare">
+            <div class="tier free">
+              <span class="label">Free · MIT</span>
+              <span class="price">$0</span>
+              <ul><li>Batch PDF extraction</li><li>CSV + JSON output</li><li>Common English layouts</li></ul>
+            </div>
+            <div class="tier pro">
+              <span class="label">Pro Kit</span>
+              <span class="price">$12 <small>one-time</small></span>
+              <ul><li>Pro CLI + rules.json</li><li>Duplicate detection</li><li>Commercial-use license</li></ul>
+            </div>
+          </div>
+          <div class="actions">
+            <a class="mini-btn" href="https://github.com/lcwhgzsyzc-boop/pdf-invoice-parser-cli" rel="noopener">View free source on GitHub</a>
+            <a class="mini-btn buy" href="https://3275766967876.gumroad.com/l/fxeqo" rel="noopener">Get Pro Kit — $12</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>SaaS Spend Auditor CLI</h3>
+          <p class="tagline">Scan a credit-card CSV for hidden subscriptions, price creep, and duplicate charges before the next renewal.</p>
+          <div class="compare">
+            <div class="tier free">
+              <span class="label">Free · MIT</span>
+              <span class="price">$0</span>
+              <ul><li>Local CSV audit</li><li>Vendor detection</li><li>Evidence report</li></ul>
+            </div>
+            <div class="tier pro">
+              <span class="label">Pro Kit</span>
+              <span class="price">$12 <small>one-time</small></span>
+              <ul><li>166-vendor library</li><li>Dashboard + email pack</li><li>Commercial-use license</li></ul>
+            </div>
+          </div>
+          <div class="actions">
+            <a class="mini-btn" href="https://github.com/lcwhgzsyzc-boop/saas-spend-auditor-cli" rel="noopener">View free source on GitHub</a>
+            <a class="mini-btn buy" href="https://3275766967876.gumroad.com/l/dqsrw" rel="noopener">Get Pro Kit — $12</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="estimator" aria-labelledby="est-title">
+      <div class="section-head">
+        <div>
+          <h2 id="est-title">Annual SaaS &amp; Payout Leakage Estimator</h2>
+          <p class="sub">Runs entirely in your browser. Nothing is sent anywhere. Adjust the inputs to see a rough annual upside.</p>
+        </div>
+      </div>
+      <div class="estimator">
+        <div class="est-grid">
+          <form id="est-form" onsubmit="return false">
+            <div class="field">
+              <label for="subs">Monthly SaaS subscriptions <span class="hint">(active paid tools)</span></label>
+              <input id="subs" type="number" min="0" max="100000" step="1" value="40" inputmode="numeric">
+            </div>
+            <div class="field">
+              <label for="orders">Payout or order rows per month <span class="hint">(Stripe, PayPal, bank lines)</span></label>
+              <input id="orders" type="number" min="0" max="10000000" step="10" value="1200" inputmode="numeric">
+            </div>
+            <div class="field">
+              <label for="rate">Your loaded hourly cost <span class="hint">(USD per hour)</span></label>
+              <input id="rate" type="number" min="0" max="10000" step="1" value="45" inputmode="numeric">
+            </div>
+            <p class="assume" style="margin-top:2px">Assumptions: 12% of subscriptions are duplicate or price-crept at $22/month average; manual reconciliation takes ~1.5 minutes per 100 rows plus 1 hour of fixed follow-up per month. Change the inputs to match your own numbers.</p>
+          </form>
+          <div class="results" aria-live="polite">
+            <div class="result-main"><small>Estimated annual upside</small><span id="r-total">$0</span></div>
+            <ul class="result-rows">
+              <li><span class="k">Recoverable SaaS leakage / yr</span><span class="v" id="r-leak">$0</span></li>
+              <li><span class="k">Hours reclaimed / yr</span><span class="v" id="r-hours">0 h</span></li>
+              <li><span class="k">Value of reclaimed time / yr</span><span class="v" id="r-time">$0</span></li>
+              <li><span class="k">Pro bundle (all three, one-time)</span><span class="v" id="r-cost">$33</span></li>
+              <li><span class="k">Estimated payback</span><span class="v" id="r-payback">—</span></li>
+            </ul>
+            <div class="notice">This is a directional estimate, not a quote. The free MIT editions cost $0 and already cover the core workflow.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 Local-First Finance Tools. Free cores are MIT licensed.</span>
+    <span><a href="https://github.com/lcwhgzsyzc-boop?tab=repositories" rel="noopener">GitHub</a> · <a href="#tools">Tools</a> · <a href="#estimator">Estimator</a></span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  var inputs = [$("subs"), $("orders"), $("rate")];
+  var money = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 });
+  var oneDecimal = new Intl.NumberFormat("en-US", { maximumFractionDigits: 1 });
+
+  function num(el, fallback) {
+    var v = parseFloat(el.value);
+    return isFinite(v) && v >= 0 ? v : fallback;
+  }
+
+  function render() {
+    var subs = num($("subs"), 0);
+    var orders = num($("orders"), 0);
+    var rate = num($("rate"), 0);
+
+    var leak = subs * 0.12 * 22 * 12;
+    var hours = ((orders / 100) * 1.5 + 60) / 60 * 12;
+    var timeValue = hours * rate;
+    var total = leak + timeValue;
+    var proBundle = 9 + 12 + 12;
+    var monthly = total / 12;
+    var paybackDays = total > 0 ? (proBundle / monthly) * 30 : null;
+
+    $("r-total").textContent = money.format(Math.round(total));
+    $("r-leak").textContent = money.format(Math.round(leak));
+    $("r-hours").textContent = oneDecimal.format(hours) + " h";
+    $("r-time").textContent = money.format(Math.round(timeValue));
+    $("r-cost").textContent = money.format(proBundle);
+    $("r-payback").textContent = paybackDays === null
+      ? "—"
+      : paybackDays < 1 ? "Under a day" : Math.round(paybackDays) + " days";
+  }
+
+  inputs.forEach(function (el) {
+    el.addEventListener("input", render);
+    el.addEventListener("change", render);
+  });
+  render();
+})();
+</script>
+</body>
+</html>
