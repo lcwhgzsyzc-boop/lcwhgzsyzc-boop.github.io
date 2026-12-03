@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Local-First Finance &amp; Privacy Tools — CSV Reconcile, PDF Invoice Parser, SaaS Spend, Git Invoice &amp; PII Scrub CLI</title>
-<meta name="description" content="Five zero-dependency, offline-first Python CLIs for finance and data privacy: reconcile payment CSVs, extract PDF invoices, audit hidden SaaS spend, invoice Git work, and scrub PII from CSV/SQL before sending it to AI. Free MIT source on GitHub; optional one-time Pro kits from $9.">
+<title>Local-First Finance, Privacy &amp; Observability Tools — CSV Reconcile, PDF Invoice Parser, SaaS Spend, Git Invoice, PII Scrub &amp; Log SLA Audit CLI</title>
+<meta name="description" content="Six zero-dependency, offline-first Python CLIs for finance, data privacy and SRE work: reconcile payment CSVs, extract PDF invoices, audit hidden SaaS spend, invoice Git work, scrub PII before AI, and turn Nginx/ALB/Cloudflare logs into client SLA reports. Free MIT source on GitHub; optional one-time Pro kits from $9.">
 <link rel="canonical" href="https://lcwhgzsyzc-boop.github.io/">
 <meta name="theme-color" content="#0f766e">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Local-First Finance Tools">
 <meta property="og:title" content="Local-First Finance Automation Tools">
-<meta property="og:description" content="Reconcile payment CSVs, extract PDF invoices, find hidden SaaS spend, and invoice Git work — all locally, with zero-dependency Python CLIs. Free MIT source; optional Pro kits from $9.">
+<meta property="og:description" content="Reconcile payment CSVs, extract PDF invoices, find hidden SaaS spend, invoice Git work, scrub PII before AI, and turn Nginx/ALB/Cloudflare logs into client SLA reports — all locally, with zero-dependency Python CLIs. Free MIT source; optional Pro kits from $9.">
 <meta property="og:url" content="https://lcwhgzsyzc-boop.github.io/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Local-First Finance Automation Tools">
-<meta name="twitter:description" content="Five offline-first Python CLIs for finance ops and local PII scrubbing. Free MIT source; optional one-time Pro kits from $9.">
+<meta name="twitter:description" content="Six offline-first Python CLIs for finance ops, local PII scrubbing, and SLA reporting from Nginx, ALB and Cloudflare logs. Free MIT source; optional one-time Pro kits from $9.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Cpath d='M18 40l10-10 7 7 12-14' fill='none' stroke='white' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <script type="application/ld+json">
 {
@@ -27,7 +27,8 @@
     {"@type": "SoftwareApplication", "name": "PDF Invoice Parser CLI", "applicationCategory": "FinanceApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://github.com/lcwhgzsyzc-boop/pdf-invoice-parser-cli"},
     {"@type": "SoftwareApplication", "name": "SaaS Spend Auditor CLI", "applicationCategory": "FinanceApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://github.com/lcwhgzsyzc-boop/saas-spend-auditor-cli"},
     {"@type": "SoftwareApplication", "name": "Git Invoice Auditor CLI", "applicationCategory": "FinanceApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://github.com/lcwhgzsyzc-boop/git-invoice-auditor-cli"},
-    {"@type": "SoftwareApplication", "name": "PII Scrub CLI", "applicationCategory": "SecurityApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://github.com/lcwhgzsyzc-boop/pii-scrub-cli"}
+    {"@type": "SoftwareApplication", "name": "PII Scrub CLI", "applicationCategory": "SecurityApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://github.com/lcwhgzsyzc-boop/pii-scrub-cli"},
+    {"@type": "SoftwareApplication", "name": "Log SLA Audit CLI", "applicationCategory": "DeveloperApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://github.com/lcwhgzsyzc-boop/log-sla-audit-cli"}
   ]
 }
 </script>
@@ -133,7 +134,7 @@
     <section class="hero" aria-labelledby="hero-title">
       <span class="eyebrow">Zero-dependency · Offline-first · MIT core</span>
       <h1 id="hero-title">Finance workflows that never upload your books.</h1>
-      <p class="lede">Five small Python CLIs that reconcile payout CSVs, pull data out of PDF invoices, expose hidden SaaS subscriptions, turn Git commits into client invoices, and scrub PII from data before it reaches an AI — all on your own machine. Read the source, run the free edition, or buy a one-time Pro kit.</p>
+      <p class="lede">Six small Python CLIs that reconcile payout CSVs, pull data out of PDF invoices, expose hidden SaaS subscriptions, turn Git commits into client invoices, scrub PII from data before it reaches an AI, and turn Nginx, AWS ALB or Cloudflare logs into client-ready SLA reports — all on your own machine. Read the source, run the free edition, or buy a one-time Pro kit.</p>
       <div class="hero-cta">
         <a class="btn primary" href="#tools">Compare free vs Pro</a>
         <a class="btn ghost" href="#estimator">Estimate your annual leakage</a>
@@ -255,7 +256,29 @@
           <div class="actions">
             <a class="mini-btn" href="https://github.com/lcwhgzsyzc-boop/pii-scrub-cli" rel="noopener">View free source on GitHub</a>
             <!-- Pro checkout is hot-swapped from GUMROAD_P5_PRODUCT_URL by the REST pipeline. -->
-            <a class="mini-btn buy" href="https://github.com/lcwhgzsyzc-boop/pii-scrub-cli/releases" data-gumroad-env="GUMROAD_P5_PRODUCT_URL" rel="noopener">Get Pro Kit — $12</a>
+            <a class="mini-btn buy" href="https://3275766967876.gumroad.com/l/lralaw" data-gumroad-env="GUMROAD_P5_PRODUCT_URL" rel="noopener">Get Pro Kit — $12</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>Log SLA Audit CLI</h3>
+          <p class="tagline">Turn Nginx combined/custom logs, AWS ALB logs, and Cloudflare Logpush NDJSON into a client-ready monthly SLA report — availability, error budget, and P50/P95/P99 latency, computed locally.</p>
+          <div class="compare">
+            <div class="tier free">
+              <span class="label">Free · MIT</span>
+              <span class="price">$0</span>
+              <ul><li>Nginx / ALB / Cloudflare parser</li><li>Availability + error budget</li><li>HTML + JSON report</li></ul>
+            </div>
+            <div class="tier pro">
+              <span class="label">Pro Kit</span>
+              <span class="price">$16 <small>one-time</small></span>
+              <ul><li>Multi-site batch runs</li><li>Maintenance-window exclusion</li><li>Incident forensics + credit calc</li></ul>
+            </div>
+          </div>
+          <div class="actions">
+            <a class="mini-btn" href="https://github.com/lcwhgzsyzc-boop/log-sla-audit-cli" rel="noopener">View free source on GitHub</a>
+            <!-- Pro checkout is hot-swapped from GUMROAD_P6_PRODUCT_URL when configured. -->
+            <a class="mini-btn buy" href="https://github.com/lcwhgzsyzc-boop/log-sla-audit-cli/releases" data-gumroad-env="GUMROAD_P6_PRODUCT_URL" rel="noopener">Get Pro Kit — $16</a>
           </div>
         </article>
       </div>
@@ -291,7 +314,7 @@
               <li><span class="k">Recoverable SaaS leakage / yr</span><span class="v" id="r-leak">$0</span></li>
               <li><span class="k">Hours reclaimed / yr</span><span class="v" id="r-hours">0 h</span></li>
               <li><span class="k">Value of reclaimed time / yr</span><span class="v" id="r-time">$0</span></li>
-              <li><span class="k">Pro bundle (all four, one-time)</span><span class="v" id="r-cost">$47</span></li>
+              <li><span class="k">Pro bundle (all six, one-time)</span><span class="v" id="r-cost">$75</span></li>
               <li><span class="k">Estimated payback</span><span class="v" id="r-payback">—</span></li>
             </ul>
             <div class="notice">This is a directional estimate, not a quote. The free MIT editions cost $0 and already cover the core workflow.</div>
@@ -330,7 +353,7 @@
     var hours = ((orders / 100) * 1.5 + 60) / 60 * 12;
     var timeValue = hours * rate;
     var total = leak + timeValue;
-    var proBundle = 9 + 12 + 12 + 14;
+    var proBundle = 9 + 12 + 12 + 14 + 12 + 16;
     var monthly = total / 12;
     var paybackDays = total > 0 ? (proBundle / monthly) * 30 : null;
 
