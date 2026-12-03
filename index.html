@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Local-First Finance Automation Tools — CSV Reconcile, PDF Invoice Parser, SaaS Spend &amp; Git Invoice Auditor</title>
-<meta name="description" content="Four zero-dependency, offline-first Python CLIs for finance operations: reconcile payment CSVs, extract PDF invoices, audit hidden SaaS spend, and invoice Git work. Free MIT source on GitHub; optional one-time Pro kits from $9.">
+<title>Local-First Finance &amp; Privacy Tools — CSV Reconcile, PDF Invoice Parser, SaaS Spend, Git Invoice &amp; PII Scrub CLI</title>
+<meta name="description" content="Five zero-dependency, offline-first Python CLIs for finance and data privacy: reconcile payment CSVs, extract PDF invoices, audit hidden SaaS spend, invoice Git work, and scrub PII from CSV/SQL before sending it to AI. Free MIT source on GitHub; optional one-time Pro kits from $9.">
 <link rel="canonical" href="https://lcwhgzsyzc-boop.github.io/">
 <meta name="theme-color" content="#0f766e">
 <meta property="og:type" content="website">
@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://lcwhgzsyzc-boop.github.io/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Local-First Finance Automation Tools">
-<meta name="twitter:description" content="Four offline-first Python CLIs for finance ops. Free MIT source; optional one-time Pro kits from $9.">
+<meta name="twitter:description" content="Five offline-first Python CLIs for finance ops and local PII scrubbing. Free MIT source; optional one-time Pro kits from $9.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Cpath d='M18 40l10-10 7 7 12-14' fill='none' stroke='white' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <script type="application/ld+json">
 {
@@ -26,7 +26,8 @@
     {"@type": "SoftwareApplication", "name": "CSV Reconcile CLI", "applicationCategory": "FinanceApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://github.com/lcwhgzsyzc-boop/csv-reconcile-cli"},
     {"@type": "SoftwareApplication", "name": "PDF Invoice Parser CLI", "applicationCategory": "FinanceApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://github.com/lcwhgzsyzc-boop/pdf-invoice-parser-cli"},
     {"@type": "SoftwareApplication", "name": "SaaS Spend Auditor CLI", "applicationCategory": "FinanceApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://github.com/lcwhgzsyzc-boop/saas-spend-auditor-cli"},
-    {"@type": "SoftwareApplication", "name": "Git Invoice Auditor CLI", "applicationCategory": "FinanceApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://github.com/lcwhgzsyzc-boop/git-invoice-auditor-cli"}
+    {"@type": "SoftwareApplication", "name": "Git Invoice Auditor CLI", "applicationCategory": "FinanceApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://github.com/lcwhgzsyzc-boop/git-invoice-auditor-cli"},
+    {"@type": "SoftwareApplication", "name": "PII Scrub CLI", "applicationCategory": "SecurityApplication", "operatingSystem": "Windows, macOS, Linux", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "url": "https://github.com/lcwhgzsyzc-boop/pii-scrub-cli"}
   ]
 }
 </script>
@@ -132,7 +133,7 @@
     <section class="hero" aria-labelledby="hero-title">
       <span class="eyebrow">Zero-dependency · Offline-first · MIT core</span>
       <h1 id="hero-title">Finance workflows that never upload your books.</h1>
-      <p class="lede">Four small Python CLIs that reconcile payout CSVs, pull data out of PDF invoices, expose hidden SaaS subscriptions, and turn Git commits into client invoices — all on your own machine. Read the source, run the free edition, or buy a one-time Pro kit.</p>
+      <p class="lede">Five small Python CLIs that reconcile payout CSVs, pull data out of PDF invoices, expose hidden SaaS subscriptions, turn Git commits into client invoices, and scrub PII from data before it reaches an AI — all on your own machine. Read the source, run the free edition, or buy a one-time Pro kit.</p>
       <div class="hero-cta">
         <a class="btn primary" href="#tools">Compare free vs Pro</a>
         <a class="btn ghost" href="#estimator">Estimate your annual leakage</a>
@@ -233,6 +234,28 @@
           <div class="actions">
             <a class="mini-btn" href="https://github.com/lcwhgzsyzc-boop/git-invoice-auditor-cli" rel="noopener">View free source on GitHub</a>
             <a class="mini-btn buy" href="https://3275766967876.gumroad.com/l/ecfoqv" rel="noopener">Get Pro Kit — $14</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>PII Scrub CLI</h3>
+          <p class="tagline">Redact or pseudonymize emails, phones, cards, SSNs, IBANs, IPs and API keys in CSV, JSON and SQL dumps — 100% locally, before the data reaches an AI.</p>
+          <div class="compare">
+            <div class="tier free">
+              <span class="label">Free · MIT</span>
+              <span class="price">$0</span>
+              <ul><li>CSV / JSON / SQL scrubber</li><li>Luhn + IBAN validation</li><li>--demo self-test</li></ul>
+            </div>
+            <div class="tier pro">
+              <span class="label">Pro Kit</span>
+              <span class="price">$12 <small>one-time</small></span>
+              <ul><li>Join-safe cross-file vault</li><li>GDPR/SOC2 audit report</li><li>Commercial-use license</li></ul>
+            </div>
+          </div>
+          <div class="actions">
+            <a class="mini-btn" href="https://github.com/lcwhgzsyzc-boop/pii-scrub-cli" rel="noopener">View free source on GitHub</a>
+            <!-- Pro checkout is hot-swapped from GUMROAD_P5_PRODUCT_URL by the REST pipeline. -->
+            <a class="mini-btn buy" href="https://github.com/lcwhgzsyzc-boop/pii-scrub-cli/releases" data-gumroad-env="GUMROAD_P5_PRODUCT_URL" rel="noopener">Get Pro Kit — $12</a>
           </div>
         </article>
       </div>
